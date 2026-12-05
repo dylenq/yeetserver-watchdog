@@ -1,0 +1,9 @@
+# Public hostnames checked from outside every ~5 minutes.
+# A site counts as up on any HTTP status below 500 (redirects, 401/426 etc. are fine).
+seerr.yeetserver.org
+lovelle.yeetserver.org
+emm.yeetserver.org
+review.yeetserver.org
+play.yeetserver.org
+downtown.yeetserver.org
+bhasha-api.yeetserver.org
